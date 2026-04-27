@@ -1,0 +1,13 @@
+{
+  "name": "Alam Clinic",
+  "description": "Premium multi-page apothecary and Unani medicine clinic by Dr. Md Firdous Alam in Taltala, Kolkata. Traditional wisdom meets modern diagnostics.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "Medical SEO",
+    "High-End Motion Design",
+    "Multi-page Architecture",
+    "Local Business Schema"
+  ]
+}
